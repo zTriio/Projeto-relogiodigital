@@ -4,11 +4,99 @@
     box-sizing: border-box;
     font-family: "Geist Pixel", sans-serif;
 }
+
 body {
-    background-color: #000;
-    color: #fff;
+    background-color: #fdfdfd;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
+}
+
+body.modo-escuro {
+    background-color: rgb(104, 100, 100);
+}
+
+.Container {
+    text-align: center;
+    background-color: WhiteSmoke;
+    width: 900px;
+    height: 500px;
+    margin: 0 auto;
+    max-width: 100%;
+    border: 2px solid #050505;
+    box-shadow: 0 0 10px rgba(7, 7, 7, 0.1);
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+body.modo-escuro .Container {
+    background-color: rgb(56, 54, 54);
+    border: 2px solid #4d4646;
+    box-shadow: 2px 2px 10px rgba(90, 90, 90, 0.945);
+}
+
+.HoraTitulo {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #000;
+    width: 25%;
+}
+
+body.modo-escuro .HoraTitulo {
+    color: #fff;
+}
+
+.Hora {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    color: #000;
+    width: 50%;
+    background-color: Azure;
+    box-shadow: 2px 2px 10px rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border: 2px solid #050505;
+    border-radius: 10px;
+}
+
+body.modo-escuro .Hora {
+    color: #fff;
+    background-color: rgb(3, 3, 3);
+    box-shadow: 2px 2px 10px rgba(255, 255, 255, 0.1);
+    border: 2px solid #fff;
+}
+
+.BotaoContainer {
+    display: flex;
+    gap: 20px;
+    bottom: 20px;
+    width: 25%;
+}
+
+.Botao {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #085cbdd3;
+    color: #020202;
+    width: 100%;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.modo-escuro .Botao {
+    background-color: #000000;
+    color: #ffffff;
+}
+body.modo-escuro .Botao:hover {
+    background-color: #ff0101;
+    color: #000000;
+}
+.Botao:hover {
+    background-color: #ff0101;
+    color: #000000;
 }

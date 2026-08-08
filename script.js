@@ -30,14 +30,12 @@ function AlterarFormato() {
     ObterHorario();
 }
 
-function AlterarCor() {
-    if (document.body.style.backgroundColor === 'black') {
-        const Branco = document.querySelector('body');
-        Branco.style.backgroundColor = `white`;
-        Branco.style.color = `black`;
-    } else {
-        const Preto = document.querySelector('body');
-        Preto.style.backgroundColor = `black`;
-        Preto.style.color = `white`;
-    }
-}
+// resolvi colocar o botao para meio que mudar para uma class de cores do css em vez de manipular cada cor indivualmente, assim fica mais facil de adicionar novas cores futuramente
+
+const body = document.querySelector('body');
+
+document.getElementById('botao-cor').addEventListener('click', () => {
+    body.classList.toggle('modo-escuro');
+});
+
+

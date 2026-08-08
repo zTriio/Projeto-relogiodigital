@@ -14,15 +14,15 @@
 
 <body onload="IniciarRelogio()">
     <div class="Container">
-        <button class="Botao" id="botao-btn" onclick="AlterarCor()">Alterar Cor</button>
         <header class="HoraTitulo">
-            <p>Horario Atual</p>
+            <p><Strong>Horario Atual</Strong></p>
         </header>
         <div class="Hora">
             <p><Strong id="horario"></Strong></p>
         </div>
-        <div class="Botao">
-            <button onclick="AlterarFormato()" id="botao-btn">Alterar Formato</button>
+        <div class="BotaoContainer">
+            <button class="Botao" onclick="AlterarFormato()" id="botao-btn">Alterar Formato</button>
+            <button class="Botao" onclick="AlterarCor()" id="botao-cor">Alterar Cor</button>
         </div>
     </div>
     <script src="script.js"></script>
